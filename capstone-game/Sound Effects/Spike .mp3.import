@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dtcc8gfjwjx05"
+path="res://.godot/imported/Spike .mp3-4cc656805275b3777ce7de47eb12fb97.mp3str"
+
+[deps]
+
+source_file="res://Sound Effects/Spike .mp3"
+dest_files=["res://.godot/imported/Spike .mp3-4cc656805275b3777ce7de47eb12fb97.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cak3lqr3l0o13"]
+
+[ext_resource type="Script" uid="uid://ds2f738845xp5" path="res://MovingPlatform.gd" id="1_e3jmf"]
+[ext_resource type="Texture2D" uid="uid://jd1c80ii61hl" path="res://Level/Pixel Adventure 1/Free/Terrain/Moving Platform.png" id="2_scre6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l3dlo"]
+size = Vector2(108, 24)
+
+[node name="AnimatableBody2D" type="AnimatableBody2D" unique_id=961094477]
+script = ExtResource("1_e3jmf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=985824268]
+position = Vector2(96, 407)
+shape = SubResource("RectangleShape2D_l3dlo")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=901581047]
+position = Vector2(96.00001, 407.5)
+scale = Vector2(2.2608695, 1.5000019)
+texture = ExtResource("2_scre6")

@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://bmx8wk08p8h4q"]
+
+[ext_resource type="Script" uid="uid://446lnru5mk3k" path="res://GameOver.gd" id="1_a1htc"]
+[ext_resource type="Texture2D" uid="uid://oos6ji8vpsfn" path="res://Level/Pixel Adventure 1/Free/Menu/Buttons/Restart.png" id="2_eksk4"]
+
+[node name="Node2D" type="Control" unique_id=1846634039]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_a1htc")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=10853313]
+z_index = -1
+layout_mode = 0
+offset_right = 1151.0
+offset_bottom = 647.0
+color = Color(0, 0, 0, 1)
+
+[node name="Title" type="Label" parent="." unique_id=1104304433]
+layout_mode = 0
+offset_right = 1151.0
+offset_bottom = 136.0
+text = "GAME COMPLETE!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ReturnButton" type="Button" parent="." unique_id=1253420351]
+layout_mode = 0
+offset_left = 485.0
+offset_top = 466.0
+offset_right = 664.0
+offset_bottom = 566.0
+text = "Return to Level 1"
+icon = ExtResource("2_eksk4")
+
+[node name="ResultText" type="Label" parent="." unique_id=598028467]
+layout_mode = 0
+offset_right = 1151.0
+offset_bottom = 646.0
+horizontal_alignment = 1
+vertical_alignment = 1

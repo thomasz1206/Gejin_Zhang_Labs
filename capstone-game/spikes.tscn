@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://db2n6i2xewksn"]
+
+[ext_resource type="Script" uid="uid://bbmrx41cyg40w" path="res://area_2d.gd" id="1_nrdsm"]
+[ext_resource type="Texture2D" uid="uid://cn4nqq1hmrxdq" path="res://Level/Pixel Adventure 1/Free/Spikes.png" id="2_8fhau"]
+[ext_resource type="AudioStream" uid="uid://dtcc8gfjwjx05" path="res://Sound Effects/Spike .mp3" id="3_8fhau"]
+
+[node name="Node2D" type="Node2D" unique_id=997781329]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1329419929]
+script = ExtResource("1_nrdsm")
+
+[node name="Spikes" type="Sprite2D" parent="Area2D" unique_id=408446239]
+texture_filter = 1
+position = Vector2(133, 553.99994)
+scale = Vector2(2.75, 2.375)
+texture = ExtResource("2_8fhau")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Area2D" unique_id=102750291]
+position = Vector2(-9.533324, -43.93542)
+scale = Vector2(1.0902778, 1.0756594)
+polygon = PackedVector2Array(111, 575, 119, 556, 129, 575)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="Area2D" unique_id=413451007]
+position = Vector2(-9.533324, -43.93542)
+scale = Vector2(1.0902778, 1.0756594)
+polygon = PackedVector2Array(131.17834, 575, 139.17834, 556, 149.17834, 575)
+
+[node name="SpikeSound" type="AudioStreamPlayer2D" parent="Area2D" unique_id=2054803790]
+stream = ExtResource("3_8fhau")
+volume_db = -7.776
